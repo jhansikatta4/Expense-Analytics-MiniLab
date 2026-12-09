@@ -1,0 +1,15 @@
+EXPENSE ANALYTICS MINI-LAB
+TEST REPORT
+
+Total Tests: 5
+Tests Passed: 5
+Tests Failed: 0
+
+Test Cases:
+1. Normal Data - Passed
+2. Empty Data - Passed
+3. All Missing Amounts - Passed
+4. Unexpected Category - Passed
+5. Duplicate Transaction ID - Passed
+
+Result: All 5 tests executed successfully.

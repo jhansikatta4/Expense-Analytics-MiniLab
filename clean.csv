@@ -1,0 +1,13 @@
+transaction_id,category,amount
+T001,Printing,1200.0
+T002,Refreshments,850.0
+T003,Travel,500.0
+T004,Printing,1200.0
+T005,Refreshments,650.0
+T006,Travel,700.0
+T007,Printing,300.0
+T008,Refreshments,450.0
+T009,Travel,700.0
+T010,Printing,550.0
+T011,Refreshments,300.0
+T012,Travel,900.0
